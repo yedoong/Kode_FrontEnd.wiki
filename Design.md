@@ -6,7 +6,7 @@
 
 ***
 ## HEADER
-LOGO img
+LOGO img <br>
 <img src="https://user-images.githubusercontent.com/88189531/145576441-25141992-067b-483c-a199-5b687a9c80c6.png" width="300px" height="300px"> <br>
 
 ## NAV
