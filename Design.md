@@ -17,3 +17,4 @@ LOGO img <br>
 4) ACTIVITY
 
 ## FOOTER
+Copyright ⓒ YAPP Since 2010. All rights reserved.
