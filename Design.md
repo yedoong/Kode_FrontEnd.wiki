@@ -11,3 +11,5 @@
 2) COMUNITY (스터디/프로젝트 구하기, QnA 등 자유로운 소통)
 3) KODE WIKI
 4) ACTIVITY
+
+## FOOTER
