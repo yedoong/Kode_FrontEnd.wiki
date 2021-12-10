@@ -7,7 +7,8 @@
 ***
 ## HEADER
 LOGO img
-![로고이미지](https://user-images.githubusercontent.com/88189531/145576441-25141992-067b-483c-a199-5b687a9c80c6.png)
+<div>
+![로고이미지](https://user-images.githubusercontent.com/88189531/145576441-25141992-067b-483c-a199-5b687a9c80c6.png){: width="100px" height="100px"}
 
 ## NAV
 0) ABOUT
