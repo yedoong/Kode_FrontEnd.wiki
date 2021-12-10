@@ -9,7 +9,7 @@
 LOGO img
 <div>
 ![로고이미지](https://user-images.githubusercontent.com/88189531/145576441-25141992-067b-483c-a199-5b687a9c80c6.png) {: width="100px" height="100px"}
-
+<img src="https://user-images.githubusercontent.com/88189531/145576441-25141992-067b-483c-a199-5b687a9c80c6.png" width="100px" height="100px">
 ## NAV
 0) ABOUT
 1) PROJECT (기업 견학, 전공 연계 봉사, 프로젝트, 멘토링 등)
