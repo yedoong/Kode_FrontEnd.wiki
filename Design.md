@@ -10,7 +10,7 @@ LOGO img <br>
 <img src="https://user-images.githubusercontent.com/88189531/145576441-25141992-067b-483c-a199-5b687a9c80c6.png" width="300px" height="300px"> <br>
 
 ## NAV
-0) ABOUT
+0) ABOUT (동아리 소개)
 1) PROJECT (기업 견학, 전공 연계 봉사, 프로젝트, 멘토링 등)
 2) COMUNITY (스터디/프로젝트 구하기, QnA 등 자유로운 소통)
 3) KODE WIKI
