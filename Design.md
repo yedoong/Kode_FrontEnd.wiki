@@ -11,10 +11,10 @@ LOGO img <br>
 
 ## NAV
 0) ABOUT (동아리 소개)
-1) _NOTICE_ (기업 견학, 전공 연계 봉사, 프로젝트, 멘토링 등) - 이름 수정
+1) NOTICE (기업 견학, 전공 연계 봉사, 프로젝트, 멘토링 등)
 2) COMMUNITY (스터디/프로젝트 구하기, QnA 등 자유로운 소통)
 3) KODE WIKI
-4) _DEVATE_ - 이름 수정
+4) DEVATE
 
 ## FOOTER
 Copyright ⓒ Kode Since 2021. All rights reserved.
