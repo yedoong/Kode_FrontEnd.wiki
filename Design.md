@@ -14,7 +14,7 @@ LOGO img <br>
 1) _PROJECT_ (기업 견학, 전공 연계 봉사, 프로젝트, 멘토링 등) - 이름 수정
 2) COMMUNITY (스터디/프로젝트 구하기, QnA 등 자유로운 소통)
 3) KODE WIKI
-4) _ACTIVITY_ - 이름 수정
+4) _DEVATE_ - 이름 수정
 
 ## FOOTER
 Copyright ⓒ Kode Since 2021. All rights reserved.
