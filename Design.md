@@ -22,5 +22,5 @@ Copyright ⓒ Kode Since 2021. All rights reserved.
 ***
 ## _와이어프레임 kakao oven_ <br>
 12.28 1차 수정 완료 <br>
-01.02 2차 수정 완료 <br>
+01.02 2차 수정 완료 <br> - **최종**
 https://ovenapp.io/project/cGZQ4ZwFv12MOchl89FyYYVNlkrZJ79m#GE8gC
